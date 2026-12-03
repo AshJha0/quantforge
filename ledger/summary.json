@@ -1,17 +1,17 @@
 {
  "counts": {
-  "fetch_failed": 4,
+  "fetch_failed": 5,
   "fit_failed": 0,
   "gap": 0,
   "holdout_blocked": 0,
-  "late": 2,
+  "late": 3,
   "ok": 6,
   "outside": 0,
   "stale_input": 0,
   "unavailable": 0,
   "within": 5
  },
- "head": "1d0b922d25cb186a1bbff6ac8d08f06058762ba93eb6c5bae7f8b641eb126a86",
+ "head": "02fc5f6b965539e7542f542c9ab331b7c603b271207696bf995337044e2dab5a",
  "label": "fitted to public US Treasury par yields with a library Nelson-Siegel fit; not an official curve",
  "latest": {
   "betas": [
@@ -62,5 +62,5 @@
   }
  },
  "ok": true,
- "records": 16
+ "records": 17
 }
