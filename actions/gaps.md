@@ -9,14 +9,14 @@ Business days Monday to Friday up to 2026-12-04, holidays from code/tools/record
 | recorder/cftc-cot-disaggregated | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 3 |
 | recorder/ecb-aaa-yield-curve | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 0 |
 | recorder/ecb-estr | 2026-11-07 | 18 | 2026-11-10, 2026-11-23, 2026-11-30 | 0 |
-| recorder/ecb-reference-rates | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 1 |
+| recorder/ecb-reference-rates | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 0 |
 | recorder/eia-ng-bulk | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 2 |
 | recorder/eurostat-hicp | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 5 |
 | recorder/fiscaldata-treasury-auctions | 2026-11-09 | 18 | 2026-11-23, 2026-11-30 | 8 |
 | recorder/frb-h10 | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 4 |
-| recorder/nyfed-bgcr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 1 |
-| recorder/nyfed-sofr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 1 |
-| recorder/nyfed-tgcr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 1 |
+| recorder/nyfed-bgcr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 0 |
+| recorder/nyfed-sofr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 0 |
+| recorder/nyfed-tgcr | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 0 |
 | recorder/ons-chaw | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 5 |
 | recorder/ons-d7bt | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 5 |
 | recorder/ons-l522 | 2026-11-07 | 18 | 2026-11-23, 2026-11-30 | 5 |

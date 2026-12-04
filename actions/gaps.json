@@ -58,7 +58,7 @@
    "2026-11-23",
    "2026-11-30"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/eia-ng-bulk",
@@ -108,7 +108,7 @@
    "2026-11-23",
    "2026-11-30"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/nyfed-sofr",
@@ -118,7 +118,7 @@
    "2026-11-23",
    "2026-11-30"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/nyfed-tgcr",
@@ -128,7 +128,7 @@
    "2026-11-23",
    "2026-11-30"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/ons-chaw",
