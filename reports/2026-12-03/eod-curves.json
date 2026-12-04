@@ -1,0 +1,376 @@
+{
+ "as_of": "2026-12-03",
+ "batch_command": {
+  "rust": "--batch"
+ },
+ "book_sha256": "49456317fff9f8425631873b4dcf71855827ab28db98669c9a5b35e060291d53",
+ "checks": [
+  {
+   "check": "USD par quotes quote levels",
+   "detail": "outside band: none",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par quotes adjacent tenor gaps",
+   "detail": "none",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "USD par quotes day change",
+   "detail": "largest 2M 0.0005",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par quotes day change (warn)",
+   "detail": "largest 2M 0.0005",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "SOFR level",
+   "detail": "2026-12-03: 0.0393",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SOFR day change",
+   "detail": "0.0006 vs 0.01",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SOFR day change (warn)",
+   "detail": "0.0006 vs 0.0025",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "USD bootstrap",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD curve discount factors in band",
+   "detail": "min 0.197082, max 0.995372",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD curve discount factors non-increasing",
+   "detail": "rises after none",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "USD curve zero rates in band",
+   "detail": "min 0.0434157, max 0.0555033",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD curve forwards in band",
+   "detail": "min 0.0432781, max 0.060533",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD fixing vs shortest quote",
+   "detail": "-0.0036 vs \u00b10.0075",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 10Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 15Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 1Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 20Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 2Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 30Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 3Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 5Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD par probe 7Y",
+   "detail": "ok",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD key-rate risk",
+   "detail": "50/50 trades ok; failed none",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "USD sum of key rates vs parallel DV01",
+   "detail": "sum 79,054.41 vs DV01 79,054.40",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "SONIA level",
+   "detail": "2026-12-02: value withheld",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SONIA day change",
+   "detail": "value withheld vs 0.01",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SONIA day change (warn)",
+   "detail": "value withheld vs 0.0025",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE curves read",
+   "detail": "OIS 3 days, nominal 3 days",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE OIS spot zero rates in band",
+   "detail": "value withheld; 50 maturities",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE OIS spot forwards in band",
+   "detail": "value withheld",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE OIS spot day change",
+   "detail": "value withheld vs 0.01",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE OIS spot day change (warn)",
+   "detail": "value withheld vs 0.003",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE nominal spot zero rates in band",
+   "detail": "value withheld; 80 maturities",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE nominal spot forwards in band",
+   "detail": "value withheld",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE nominal spot day change",
+   "detail": "value withheld vs 0.01",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE nominal spot day change (warn)",
+   "detail": "value withheld vs 0.003",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "GBP OIS vs nominal gap",
+   "detail": "value withheld vs 0.015; 50 shared maturities",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "GBP SONIA vs shortest OIS spot",
+   "detail": "value withheld vs 0.0075; OIS shortest maturity 0.5y",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "GBP BoE curve date vs SONIA",
+   "detail": "BoE 2026-12-03, SONIA 2026-12-02",
+   "level": "warn",
+   "ok": true
+  }
+ ],
+ "curve_label": "USD proxy curve: Treasury par yields bootstrapped with SOFR OIS conventions. Not a SOFR swap curve.",
+ "dv01": 79054.4016451238,
+ "gbp_reference": {
+  "boe_date": "2026-12-03",
+  "nominal_maturities": 80,
+  "ois_maturities": 50
+ },
+ "impl": "rust",
+ "key_rate": {
+  "10Y": 62310.85757376236,
+  "1M": -18.714651753740327,
+  "1Y": -982.7887373794288,
+  "20Y": 62035.51373044957,
+  "2M": -7.494162173315999e-05,
+  "2Y": -28524.789562788952,
+  "30Y": -56467.19830064787,
+  "3M": 0.0014100999146648974,
+  "3Y": 6330.084458656351,
+  "4M": -0.02601309111332739,
+  "5Y": -11117.528966398586,
+  "6M": 1.1052228364710572,
+  "7Y": 45487.8939817157
+ },
+ "sonia_latest_date": "2026-12-02",
+ "usd_pillars": [
+  {
+   "date": "2027-01-11",
+   "discount_factor": 0.9953718064852308
+  },
+  {
+   "date": "2027-02-10",
+   "discount_factor": 0.9917305985960482
+  },
+  {
+   "date": "2027-03-10",
+   "discount_factor": 0.9884435506972958
+  },
+  {
+   "date": "2027-04-09",
+   "discount_factor": 0.9845346948107243
+  },
+  {
+   "date": "2027-06-09",
+   "discount_factor": 0.9769464841778397
+  },
+  {
+   "date": "2027-12-09",
+   "discount_factor": 0.9537175013847717
+  },
+  {
+   "date": "2028-12-11",
+   "discount_factor": 0.907175718088625
+  },
+  {
+   "date": "2029-12-11",
+   "discount_factor": 0.8637891195190877
+  },
+  {
+   "date": "2031-12-10",
+   "discount_factor": 0.7829934638400747
+  },
+  {
+   "date": "2033-12-09",
+   "discount_factor": 0.7065317020391169
+  },
+  {
+   "date": "2036-12-10",
+   "discount_factor": 0.6027722247427966
+  },
+  {
+   "date": "2046-12-11",
+   "discount_factor": 0.3288862743264626
+  },
+  {
+   "date": "2056-12-11",
+   "discount_factor": 0.19708218292368807
+  }
+ ],
+ "usd_quotes": [
+  {
+   "rate": 0.0429,
+   "tenor": "1M"
+  },
+  {
+   "rate": 0.0435,
+   "tenor": "2M"
+  },
+  {
+   "rate": 0.0434,
+   "tenor": "3M"
+  },
+  {
+   "rate": 0.044500000000000005,
+   "tenor": "4M"
+  },
+  {
+   "rate": 0.0452,
+   "tenor": "6M"
+  },
+  {
+   "rate": 0.0471,
+   "tenor": "1Y"
+  },
+  {
+   "rate": 0.048600000000000004,
+   "tenor": "2Y"
+  },
+  {
+   "rate": 0.0489,
+   "tenor": "3Y"
+  },
+  {
+   "rate": 0.0492,
+   "tenor": "5Y"
+  },
+  {
+   "rate": 0.0499,
+   "tenor": "7Y"
+  },
+  {
+   "rate": 0.0508,
+   "tenor": "10Y"
+  },
+  {
+   "rate": 0.0547,
+   "tenor": "20Y"
+  },
+  {
+   "rate": 0.0542,
+   "tenor": "30Y"
+  }
+ ],
+ "workflow": "EOD curves"
+}
