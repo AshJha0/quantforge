@@ -7,11 +7,11 @@
   "late": 5,
   "ok": 9,
   "outside": 0,
-  "stale_input": 1,
+  "stale_input": 2,
   "unavailable": 0,
   "within": 5
  },
- "head": "c3fa66433feb890bd228215b4a46adca92870723b10d5a6977d3dd2a8add78ed",
+ "head": "3e2ebe46f35c1245b730a2cc5d79d34b057b080a41a9c4e950f127bbaf503634",
  "label": "fitted to public US Treasury par yields with a library Nelson-Siegel fit; not an official curve",
  "latest": {
   "betas": [
@@ -62,5 +62,5 @@
   }
  },
  "ok": true,
- "records": 21
+ "records": 22
 }
