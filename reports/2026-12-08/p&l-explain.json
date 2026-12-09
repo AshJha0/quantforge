@@ -1,0 +1,234 @@
+{
+ "as_of": "2026-12-08",
+ "batch_command": {
+  "rust": "--batch"
+ },
+ "checks": [
+  {
+   "check": "OIS 2Y RECEIVE explained share >= 95%",
+   "detail": "100.0% of 18 days, 0 errors",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "OIS 10Y RECEIVE explained share >= 95%",
+   "detail": "100.0% of 18 days, 0 errors",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "OIS 30Y PAY explained share >= 95%",
+   "detail": "100.0% of 18 days, 0 errors",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "Bond 4.25% 2035 explained share >= 95%",
+   "detail": "100.0% of 18 days, 0 errors",
+   "level": "fail",
+   "ok": true
+  }
+ ],
+ "impl": "rust",
+ "label": "Real moves of a proxy curve; synthetic product terms. USD proxy curve: Treasury par yields bootstrapped with SOFR OIS conventions. Not a SOFR swap curve.",
+ "pairs": 18,
+ "summary": {
+  "Bond 4.25% 2035": {
+   "days": 18,
+   "errors": 0,
+   "explained": 18,
+   "ks": 0.05555555555555558,
+   "p50": 0.0010883079611351345,
+   "p95": 0.005915700086960593,
+   "p99": 0.006172980277262249,
+   "share": 1.0,
+   "spearman": 1.0,
+   "worst": [
+    {
+     "end": "2026-11-20",
+     "full_pnl": 85475.34163055196,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-19",
+     "unexplained": 527.6375980776502
+    },
+    {
+     "end": "2026-11-12",
+     "full_pnl": -82881.50862118043,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-10",
+     "unexplained": 490.3021477577422
+    },
+    {
+     "end": "2026-12-01",
+     "full_pnl": -87687.18546033837,
+     "largest_move_bp": 13.0,
+     "start": "2026-11-30",
+     "unexplained": 487.468558780849
+    },
+    {
+     "end": "2026-11-27",
+     "full_pnl": -58940.45181462169,
+     "largest_move_bp": 9.0,
+     "start": "2026-11-25",
+     "unexplained": 218.2362868464188
+    },
+    {
+     "end": "2026-12-04",
+     "full_pnl": 49200.88574606739,
+     "largest_move_bp": 8.0,
+     "start": "2026-12-03",
+     "unexplained": 161.7299357412121
+    }
+   ]
+  },
+  "OIS 10Y RECEIVE": {
+   "days": 18,
+   "errors": 0,
+   "explained": 18,
+   "ks": 0.11111111111111116,
+   "p50": 0.0013090878606750382,
+   "p95": 0.006416607330929309,
+   "p99": 0.006647300196471498,
+   "share": 1.0,
+   "spearman": 0.9979360165118679,
+   "worst": [
+    {
+     "end": "2026-12-01",
+     "full_pnl": -101585.0491898318,
+     "largest_move_bp": 13.0,
+     "start": "2026-11-30",
+     "unexplained": 636.090237798242
+    },
+    {
+     "end": "2026-11-20",
+     "full_pnl": 94508.23893787152,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-19",
+     "unexplained": 628.2246352598886
+    },
+    {
+     "end": "2026-11-12",
+     "full_pnl": -93539.73367277723,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-10",
+     "unexplained": 600.2077408179175
+    },
+    {
+     "end": "2026-11-27",
+     "full_pnl": -70729.06952405478,
+     "largest_move_bp": 9.0,
+     "start": "2026-11-25",
+     "unexplained": 299.02092218768666
+    },
+    {
+     "end": "2026-12-04",
+     "full_pnl": 54823.81727589525,
+     "largest_move_bp": 8.0,
+     "start": "2026-12-03",
+     "unexplained": 198.58007611151697
+    }
+   ]
+  },
+  "OIS 2Y RECEIVE": {
+   "days": 18,
+   "errors": 0,
+   "explained": 18,
+   "ks": 0.11111111111111116,
+   "p50": 0.0003896794016081906,
+   "p95": 0.0016991557703823791,
+   "p99": 0.0017987814975734659,
+   "share": 1.0,
+   "spearman": 0.9876160990712074,
+   "worst": [
+    {
+     "end": "2026-11-20",
+     "full_pnl": 61672.80397951954,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-19",
+     "unexplained": 110.93589870183496
+    },
+    {
+     "end": "2026-11-12",
+     "full_pnl": -61435.21173153435,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-10",
+     "unexplained": 104.38799451829982
+    },
+    {
+     "end": "2026-12-01",
+     "full_pnl": -47376.52913318485,
+     "largest_move_bp": 13.0,
+     "start": "2026-11-30",
+     "unexplained": 57.80526190722594
+    },
+    {
+     "end": "2026-11-27",
+     "full_pnl": -37861.61206632624,
+     "largest_move_bp": 9.0,
+     "start": "2026-11-25",
+     "unexplained": 38.67335362966696
+    },
+    {
+     "end": "2026-12-04",
+     "full_pnl": 33090.98738008831,
+     "largest_move_bp": 8.0,
+     "start": "2026-12-03",
+     "unexplained": 28.956470758734213
+    }
+   ]
+  },
+  "OIS 30Y PAY": {
+   "days": 18,
+   "errors": 0,
+   "explained": 18,
+   "ks": 0.11111111111111116,
+   "p50": 0.0015465393622851593,
+   "p95": 0.010823979691513958,
+   "p99": 0.012383237902404752,
+   "share": 1.0,
+   "spearman": 0.9917440660474717,
+   "worst": [
+    {
+     "end": "2026-12-01",
+     "full_pnl": 74110.71617492105,
+     "largest_move_bp": 13.0,
+     "start": "2026-11-30",
+     "unexplained": -917.7306295116432
+    },
+    {
+     "end": "2026-11-20",
+     "full_pnl": -67561.20682542556,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-19",
+     "unexplained": -731.2811306125805
+    },
+    {
+     "end": "2026-11-27",
+     "full_pnl": 67391.86256548902,
+     "largest_move_bp": 9.0,
+     "start": "2026-11-25",
+     "unexplained": -660.0565401891508
+    },
+    {
+     "end": "2026-11-12",
+     "full_pnl": 59120.698426822215,
+     "largest_move_bp": 16.0,
+     "start": "2026-11-10",
+     "unexplained": -612.7311833155836
+    },
+    {
+     "end": "2026-11-25",
+     "full_pnl": -45381.0468811866,
+     "largest_move_bp": 6.0,
+     "start": "2026-11-24",
+     "unexplained": -283.70275265420787
+    }
+   ]
+  }
+ },
+ "threshold": "5% max(|full|, gross first-order P&L) + 1e-8 notional; a project choice, not FRTB PLA",
+ "workflow": "P&L explain",
+ "years": [
+  2026
+ ]
+}
