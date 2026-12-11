@@ -1,0 +1,68 @@
+{
+ "as_of": "2026-12-10",
+ "averages": [
+  {
+   "date": "2026-12-10",
+   "diff": "-1.02e-09",
+   "library_pct": "3.9370299",
+   "operation": "rates.ois.compound_dated",
+   "published_pct": "3.93703",
+   "window": 30
+  }
+ ],
+ "batch_command": {
+  "rust": "--batch"
+ },
+ "checks": [
+  {
+   "check": "SOFR level",
+   "detail": "2026-12-09: 0.0391",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SOFR day change",
+   "detail": "0 vs 0.01",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "SOFR day change (warn)",
+   "detail": "0 vs 0.0025",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "30-day average 2026-12-10",
+   "detail": "diff -1.02e-09",
+   "level": "fail",
+   "ok": true
+  },
+  {
+   "check": "Index step 2026-12-07",
+   "detail": "diff -6.91e-07",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "Index step 2026-12-08",
+   "detail": "diff -2.36e-07",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "Index step 2026-12-09",
+   "detail": "diff 1.18e-06",
+   "level": "warn",
+   "ok": true
+  },
+  {
+   "check": "Index step 2026-12-10",
+   "detail": "diff -2.45e-07",
+   "level": "warn",
+   "ok": true
+  }
+ ],
+ "workflow": "SOFR check",
+ "worst_abs_diff": 1.0240538694805679e-09
+}
