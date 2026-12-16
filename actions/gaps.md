@@ -5,7 +5,7 @@ Business days Monday to Friday up to 2026-12-16, holidays from code/tools/record
 | Series | From | Expected | Missing | Longest run of unchanged bytes |
 |---|---|---:|---|---:|
 | recorder/bls-cpi-u-nsa | 2026-11-09 | 26 | 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 0 |
-| recorder/boe-sonia | 2026-11-07 | 26 | 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 1 |
+| recorder/boe-sonia | 2026-11-07 | 26 | 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 0 |
 | recorder/cftc-cot-disaggregated | 2026-11-07 | 26 | 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 3 |
 | recorder/ecb-aaa-yield-curve | 2026-11-07 | 26 | 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 1 |
 | recorder/ecb-estr | 2026-11-07 | 26 | 2026-11-10, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 | 0 |
