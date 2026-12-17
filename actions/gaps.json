@@ -58,7 +58,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/ecb-reference-rates",
@@ -82,7 +82,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 3
+  "unchanged_run": 2
  },
  {
   "series": "recorder/eurostat-hicp",
