@@ -1,6 +1,6 @@
 # EOD curves: 2026-12-16
 
-Result: **PASS** (39 checks, 0 failed, 0 warnings). Generated 2026-12-16T22:33Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
+Result: **PASS** (39 checks, 0 failed, 0 warnings). Generated 2026-12-17T19:38Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
 
 
 ## USD
@@ -46,7 +46,7 @@ USD proxy curve: Treasury par yields bootstrapped with SOFR OIS conventions. Not
 
 ## GBP
 
-Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal government spot curve (79 maturities) for 2026-12-15, from the latest yield curve data zip, with SONIA fixings to 2026-12-14. Only pass or fail is published: the curves are Bank copyright, licensed here for internal non-commercial use only, and raw SONIA may not be redistributed until the Bank answers (`tools/recorder/sources.json`); the zip is fetched per run and no raw copy is kept. The library does not build its own GBP curve: free data has no SONIA swap quotes to bootstrap from.
+Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal government spot curve (79 maturities) for 2026-12-16, from the latest yield curve data zip, with SONIA fixings to 2026-12-15. Only pass or fail is published: the curves are Bank copyright, licensed here for internal non-commercial use only, and raw SONIA may not be redistributed until the Bank answers (`tools/recorder/sources.json`); the zip is fetched per run and no raw copy is kept. The library does not build its own GBP curve: free data has no SONIA swap quotes to bootstrap from.
 
 ## Checks
 
@@ -56,15 +56,15 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | USD par quotes adjacent tenor gaps | warn | ok | none |
 | USD par quotes day change | fail | ok | largest 5Y 0.0007 |
 | USD par quotes day change (warn) | warn | ok | largest 5Y 0.0007 |
-| SOFR level | fail | ok | 2026-12-15: 0.042 |
-| SOFR day change | fail | ok | 0.0006 vs 0.01 |
-| SOFR day change (warn) | warn | ok | 0.0006 vs 0.0025 |
+| SOFR level | fail | ok | 2026-12-16: 0.0418 |
+| SOFR day change | fail | ok | 0.0002 vs 0.01 |
+| SOFR day change (warn) | warn | ok | 0.0002 vs 0.0025 |
 | USD bootstrap | fail | ok | ok |
 | USD curve discount factors in band | fail | ok | min 0.202593, max 0.995717 |
 | USD curve discount factors non-increasing | warn | ok | rises after none |
 | USD curve zero rates in band | fail | ok | min 0.0435141, max 0.0542589 |
 | USD curve forwards in band | fail | ok | min 0.0435141, max 0.0597814 |
-| USD fixing vs shortest quote | warn | ok | -0.001 vs ±0.0075 |
+| USD fixing vs shortest quote | warn | ok | -0.0012 vs ±0.0075 |
 | USD par probe 10Y | fail | ok | ok |
 | USD par probe 15Y | fail | ok | ok |
 | USD par probe 1Y | fail | ok | ok |
@@ -76,10 +76,10 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | USD par probe 7Y | fail | ok | ok |
 | USD key-rate risk | fail | ok | 50/50 trades ok; failed none |
 | USD sum of key rates vs parallel DV01 | warn | ok | sum 79,682.48 vs DV01 79,682.48 |
-| SONIA level | fail | ok | 2026-12-14: value withheld |
+| SONIA level | fail | ok | 2026-12-15: value withheld |
 | SONIA day change | fail | ok | value withheld vs 0.01 |
 | SONIA day change (warn) | warn | ok | value withheld vs 0.0025 |
-| GBP BoE curves read | fail | ok | OIS 11 days, nominal 11 days |
+| GBP BoE curves read | fail | ok | OIS 12 days, nominal 12 days |
 | GBP BoE OIS spot zero rates in band | fail | ok | value withheld; 50 maturities |
 | GBP BoE OIS spot forwards in band | fail | ok | value withheld |
 | GBP BoE OIS spot day change | fail | ok | value withheld vs 0.01 |
@@ -90,7 +90,7 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | GBP BoE nominal spot day change (warn) | warn | ok | value withheld vs 0.003 |
 | GBP OIS vs nominal gap | warn | ok | value withheld vs 0.015; 49 shared maturities |
 | GBP SONIA vs shortest OIS spot | warn | ok | value withheld vs 0.0075; OIS shortest maturity 0.5y |
-| GBP BoE curve date vs SONIA | warn | ok | BoE 2026-12-15, SONIA 2026-12-14 |
+| GBP BoE curve date vs SONIA | warn | ok | BoE 2026-12-16, SONIA 2026-12-15 |
 
 ## Data notices
 

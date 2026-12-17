@@ -31,19 +31,19 @@
   },
   {
    "check": "SOFR level",
-   "detail": "2026-12-15: 0.042",
+   "detail": "2026-12-16: 0.0418",
    "level": "fail",
    "ok": true
   },
   {
    "check": "SOFR day change",
-   "detail": "0.0006 vs 0.01",
+   "detail": "0.0002 vs 0.01",
    "level": "fail",
    "ok": true
   },
   {
    "check": "SOFR day change (warn)",
-   "detail": "0.0006 vs 0.0025",
+   "detail": "0.0002 vs 0.0025",
    "level": "warn",
    "ok": true
   },
@@ -79,7 +79,7 @@
   },
   {
    "check": "USD fixing vs shortest quote",
-   "detail": "-0.001 vs \u00b10.0075",
+   "detail": "-0.0012 vs \u00b10.0075",
    "level": "warn",
    "ok": true
   },
@@ -151,7 +151,7 @@
   },
   {
    "check": "SONIA level",
-   "detail": "2026-12-14: value withheld",
+   "detail": "2026-12-15: value withheld",
    "level": "fail",
    "ok": true
   },
@@ -169,7 +169,7 @@
   },
   {
    "check": "GBP BoE curves read",
-   "detail": "OIS 11 days, nominal 11 days",
+   "detail": "OIS 12 days, nominal 12 days",
    "level": "fail",
    "ok": true
   },
@@ -235,7 +235,7 @@
   },
   {
    "check": "GBP BoE curve date vs SONIA",
-   "detail": "BoE 2026-12-15, SONIA 2026-12-14",
+   "detail": "BoE 2026-12-16, SONIA 2026-12-15",
    "level": "warn",
    "ok": true
   }
@@ -243,7 +243,7 @@
  "curve_label": "USD proxy curve: Treasury par yields bootstrapped with SOFR OIS conventions. Not a SOFR swap curve.",
  "dv01": 79682.47501711521,
  "gbp_reference": {
-  "boe_date": "2026-12-15",
+  "boe_date": "2026-12-16",
   "nominal_maturities": 79,
   "ois_maturities": 50
  },
@@ -263,7 +263,7 @@
   "6M": 1.152384375782276,
   "7Y": 45818.342966337106
  },
- "sonia_latest_date": "2026-12-14",
+ "sonia_latest_date": "2026-12-15",
  "usd_pillars": [
   {
    "date": "2027-01-21",
