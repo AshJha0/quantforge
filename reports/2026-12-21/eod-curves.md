@@ -1,6 +1,6 @@
 # EOD curves: 2026-12-21
 
-Result: **PASS** (39 checks, 0 failed, 0 warnings). Generated 2026-12-21T22:27Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
+Result: **PASS** (39 checks, 0 failed, 1 warnings). Generated 2026-12-22T20:45Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
 
 
 ## USD
@@ -46,7 +46,7 @@ USD proxy curve: Treasury par yields bootstrapped with SOFR OIS conventions. Not
 
 ## GBP
 
-Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal government spot curve (79 maturities) for 2026-12-17, from the latest yield curve data zip, with SONIA fixings to 2026-12-17. Only pass or fail is published: the curves are Bank copyright, licensed here for internal non-commercial use only, and raw SONIA may not be redistributed until the Bank answers (`tools/recorder/sources.json`); the zip is fetched per run and no raw copy is kept. The library does not build its own GBP curve: free data has no SONIA swap quotes to bootstrap from.
+Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal government spot curve (79 maturities) for 2026-12-17, from the latest yield curve data zip, with SONIA fixings to 2026-12-18. Only pass or fail is published: the curves are Bank copyright, licensed here for internal non-commercial use only, and raw SONIA may not be redistributed until the Bank answers (`tools/recorder/sources.json`); the zip is fetched per run and no raw copy is kept. The library does not build its own GBP curve: free data has no SONIA swap quotes to bootstrap from.
 
 ## Checks
 
@@ -56,7 +56,7 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | USD par quotes adjacent tenor gaps | warn | ok | none |
 | USD par quotes day change | fail | ok | largest 2Y 0.0005 |
 | USD par quotes day change (warn) | warn | ok | largest 2Y 0.0005 |
-| SOFR level | fail | ok | 2026-12-18: 0.0418 |
+| SOFR level | fail | ok | 2026-12-21: 0.0417 |
 | SOFR day change | fail | ok | 0.0001 vs 0.01 |
 | SOFR day change (warn) | warn | ok | 0.0001 vs 0.0025 |
 | USD bootstrap | fail | ok | ok |
@@ -64,7 +64,7 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | USD curve discount factors non-increasing | warn | ok | rises after none |
 | USD curve zero rates in band | fail | ok | min 0.0436125, max 0.0553055 |
 | USD curve forwards in band | fail | ok | min 0.0436125, max 0.0607309 |
-| USD fixing vs shortest quote | warn | ok | -0.0013 vs ±0.0075 |
+| USD fixing vs shortest quote | warn | ok | -0.0014 vs ±0.0075 |
 | USD par probe 10Y | fail | ok | ok |
 | USD par probe 15Y | fail | ok | ok |
 | USD par probe 1Y | fail | ok | ok |
@@ -76,7 +76,7 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | USD par probe 7Y | fail | ok | ok |
 | USD key-rate risk | fail | ok | 50/50 trades ok; failed none |
 | USD sum of key rates vs parallel DV01 | warn | ok | sum 79,222.12 vs DV01 79,222.11 |
-| SONIA level | fail | ok | 2026-12-17: value withheld |
+| SONIA level | fail | ok | 2026-12-18: value withheld |
 | SONIA day change | fail | ok | value withheld vs 0.01 |
 | SONIA day change (warn) | warn | ok | value withheld vs 0.0025 |
 | GBP BoE curves read | fail | ok | OIS 13 days, nominal 13 days |
@@ -90,7 +90,7 @@ Reference: Bank of England fitted OIS spot curve (50 maturities) and nominal gov
 | GBP BoE nominal spot day change (warn) | warn | ok | value withheld vs 0.003 |
 | GBP OIS vs nominal gap | warn | ok | value withheld vs 0.015; 49 shared maturities |
 | GBP SONIA vs shortest OIS spot | warn | ok | value withheld vs 0.0075; OIS shortest maturity 0.5y |
-| GBP BoE curve date vs SONIA | warn | ok | BoE 2026-12-17, SONIA 2026-12-17 |
+| GBP BoE curve date vs SONIA | warn | NOT OK | BoE 2026-12-17, SONIA 2026-12-18 |
 
 ## Data notices
 
