@@ -21,7 +21,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/cftc-cot-disaggregated",
@@ -45,7 +45,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/ecb-estr",
@@ -58,7 +58,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/ecb-reference-rates",
@@ -70,7 +70,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/eia-ng-bulk",
@@ -132,7 +132,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/nyfed-sofr",
@@ -144,7 +144,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/nyfed-tgcr",
@@ -156,7 +156,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "recorder/ons-chaw",
@@ -258,7 +258,7 @@
    "2026-12-07",
    "2026-12-14"
   ],
-  "unchanged_run": 1
+  "unchanged_run": 0
  },
  {
   "series": "study/R3-03",
