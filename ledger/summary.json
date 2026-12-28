@@ -1,13 +1,13 @@
 {
- "declared_on_time_days": 21,
+ "declared_on_time_days": 22,
  "gaps": 2,
- "head": "990da035f2841121bdaa9439aedbe5612b635ba986d19db1cbca7941479c5a63",
+ "head": "2fbe4c4abc4b670390bf823a1d5a7d5b9a3bc09801f74039dbc752350478605a",
  "label": "paper marks on a fitted curve; not tradable",
- "last_date": "2026-12-24",
+ "last_date": "2026-12-28",
  "late_days": 1,
- "nav": "10022064.2859",
+ "nav": "10025965.8774",
  "note": "declared_on_time_days counts rows the runner labelled on time; recorded trading days are counted from Bitcoin block times by verify --bitcoin-headers",
  "ok": true,
- "pnl": "22064.2859",
- "records": 25
+ "pnl": "25965.8774",
+ "records": 26
 }
