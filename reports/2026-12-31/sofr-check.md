@@ -1,6 +1,6 @@
 # SOFR check: 2026-12-31
 
-Result: **PASS** (12 checks, 0 failed, 0 warnings). Generated 2026-12-31T21:17Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
+Result: **PASS** (12 checks, 0 failed, 0 warnings). Generated 2027-01-01T21:39Z by `tools/workflows/`. Batch command: rust `quantforge --batch`.
 
 
 ## Published averages against the library
